@@ -1,0 +1,29 @@
+# Mở tệp .gitignore bằng trình soạn thảo văn bản.
+# Sau đó, dán nội dung sau vào:
+# ------------------------------------------------------------------
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Ss]napshots/
+[Aa]ssembly-[Cc]sharp[-]*.(csproj|unityproj)
+[Aa]ssembly-[Cc]sharp-[Ee]ditor[-]*.(csproj|unityproj)
+*.pidb
+*.unityproj
+*.suo
+*.sln.idef
+*.user
+*.userprefs
+*.DS_Store
+*.gz
+*.pdf
+*.zip
+*.rar
+
+
+.vs/
+*.vsconfig
+SpaceGame.sln
